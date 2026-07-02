@@ -1,0 +1,27 @@
+/* #box2 {
+    height:150px;
+    width: 120px;
+    color: rgb(231, 229, 226);
+    background-color: rgb(15, 132, 235);
+    text-align: center;
+
+
+}
+#box {
+    height:100px;
+    width: 100px;
+    color: rgb(231, 229, 226);
+    background-color: rgb(27, 32, 26);
+    text-align: center;
+} */
+
+
+.content {
+    background-color: pink;
+    font-style: italic;
+    font-size: larger;
+}
+
+.newClass {
+    background-color: aqua;
+}
